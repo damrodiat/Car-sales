@@ -1,0 +1,285 @@
+.site-footer {
+    background: #222;
+    color: #fff;
+    padding: 0.3em 0 0.2em 0;
+    text-align: center;
+    position: fixed;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    margin-top: 0;
+    z-index: 100;
+}
+
+.footer-title {
+    font-size: 1.5em;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 0.5em;
+    display: block;
+    color: gold;
+}
+
+.footer-copy {
+    font-size: 1em;
+    color: gold;
+    margin-top: 0.2em;
+}
+
+.newsletter-form {
+    margin-top: 1em;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.5em;
+}
+
+.newsletter-label {
+    color: gold;
+    font-size: 1em;
+    margin-bottom: 0.5em;
+}
+
+.newsletter-form input[type="email"] {
+    padding: 0.5em 1em;
+    border: 1px solid gold;
+    border-radius: 4px;
+    font-size: 1em;
+    outline: none;
+}
+
+.newsletter-btn {
+    background: gold;
+    color: #111;
+    border: none;
+    padding: 0.5em 1.5em;
+    border-radius: 4px;
+    font-size: 1em;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s, color 0.3s;
+}
+
+.newsletter-btn:hover {
+    background: #111;
+    color: gold;
+    border: 1px solid gold;
+}
+.navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background: linear-gradient(90deg, gold 0%, black 100%);
+    box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+    z-index: 1000;
+}
+
+.navbar-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0.5em 2em;
+}
+
+.navbar-brand {
+    font-size: 2em;
+    font-weight: bold;
+    color: black;
+    text-decoration: none;
+    letter-spacing: 2px;
+}
+
+.navbar-links {
+    list-style: none;
+    display: flex;
+    gap: 2em;
+    margin: 0;
+    padding: 0;
+}
+
+.navbar-links li a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 1.1em;
+    font-weight: 500;
+    padding: 0.5em 1em;
+    border-radius: 4px;
+}
+
+.navbar-links li a:hover {
+    background: gold;
+    color: black;
+}
+
+
+
+.color-transition-btn,
+.color-transition-btn:link,
+.color-transition-btn:visited {
+    background-color: black;
+    color: #fff;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 1rem;
+    text-decoration: none;
+    display: inline-block;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.color-transition-btn:hover {
+    background-color: gold;
+    color: #fff;
+}
+
+body{
+    object-fit: cover;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+.about-bg {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background: url('images/luxurycar2.jpg') center center/cover no-repeat;
+    z-index: 0;
+}
+.about-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background: rgba(20, 20, 20, 0.7);
+    z-index: 1;
+}
+.about {
+    position: relative;
+    z-index: 2;
+    max-width: 700px;
+    margin: 100px auto 40px auto;
+    background: transparent;
+    border-radius: 12px;
+    box-shadow: none;
+    padding: 2.5em 2em;
+    text-align: center;
+}
+.about h2 {
+    color: gold;
+    font-size: 2.5em;
+    margin-bottom: 0.5em;
+    letter-spacing: 2px;
+}
+.about span {
+    color: gold;
+    font-weight: bold;
+}
+.about p {
+    color: #fff;
+    font-size: 1.15em;
+    line-height: 1.7;
+    margin-bottom: 1.2em;
+    text-shadow: 1px 1px 8px rgba(0,0,0,0.7);
+}
+@media (max-width: 600px) {
+    .about {
+        padding: 1em 0.5em;
+        margin: 80px 8px 20px 8px;
+    }
+    .about h2 {
+        font-size: 2em;
+    }
+}
+  body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #0a0a0a;
+  color: #fff;
+  margin: 0;
+  padding: 0;
+}
+
+.page-title {
+  text-align: center;
+  color: gold;
+  margin-top: 40px;
+  font-size: 2.5em;
+}
+
+.services {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+  flex-wrap: wrap;
+  padding: 40px;
+}
+
+.service-card {
+  background: rgba(255, 215, 0, 0.05);
+  border: 1px solid gold;
+  border-radius: 15px;
+  width: 300px;
+  padding: 20px;
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.service-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 0 25px gold;
+}
+
+.service-card img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+footer {
+  text-align: center;
+  padding: 15px;
+  background: black;
+  color: gold;
+  font-size: 0.9em;
+}
+
+
+.mybtn{
+    background-color:transparent;
+  /* border: 2px solid #d4af37; */
+  color: #d4af37;
+  width: 400px;
+  text-decoration: none;
+  font-size: 1.1em;
+  border-radius: 5px;
+  transition:  0.3s, color 0.3s;
+  text-align: right;
+  padding-left: 800px; margin-top: 620px
+  justify-co
+}
+.btn {
+  background-color:transparent;
+  border: 3px solid #d4af37;
+  color: #d4af37;
+  padding: 10px 30px;
+  text-decoration: none;
+  font-size: 1.1em;
+  border-radius: 5px;
+  transition:  0.3s, color 0.3s;
+  text-align: center;
+  margin: 100px;
+}
+
+.btn:hover {
+  background-color: #d4af37;
+ color: black;
+}

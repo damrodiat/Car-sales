@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        body {
+            background:black;
+            font-family: 'Segoe UI', Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+        .navbar {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 0.4em 1em;
+            background: linear-gradient(90deg, gold 0%, black 100%);
+            box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+        }
+        .logo {
+            font-size: 2em;
+            font-weight: bold;
+            color: gold;
+            text-decoration: none;
+            letter-spacing: 2px;
+            font-family: 'Segoe UI', Arial, sans-serif;
+            text-shadow: 1px 1px 8px rgba(0,0,0,0.3);
+        }
+        .navbar-links {
+            list-style: none;
+            display: flex;
+            gap: 2em;
+            margin: 0;
+            padding: 0;
+        }
+        .navbar-links li a {
+            color: #fff;
+            text-decoration: none;
+            font-size: 1.1em;
+            font-weight: 500;
+            padding: 0.5em 1em;
+            border-radius: 4px;
+            transition: 0.3s, color 0.3s;
+        }
+        .navbar-links li a:hover {
+            background: gold;
+            color: black;
+        }
+        .about {
+            max-width: 700px;
+            margin: 100px auto 40px auto;
+            background:gold;
+            border-radius: 12px;
+            box-shadow: 0 4px 24px rgba(0,0,0,0.08);
+            padding: 2.5em 2em;
+            text-align: center;
+        }
+        .about h2 {
+            color: black;
+            font-size: 2.5em;
+            margin-bottom: 0.5em;
+            letter-spacing: 2px;
+        }
+        .about span {
+            color: black;
+            font-weight: bold;
+        }
+        .about p {
+            color: #222;
+            font-size: 1.15em;
+            line-height: 1.7;
+            margin-bottom: 1.2em;
+        }
+        @media (max-width: 600px) {
+            .about {
+                padding: 1em 0.5em;
+                margin: 80px 8px 20px 8px;
+            }
+            .about h2 {
+                font-size: 2em;
+            }
+            .navbar {
+                flex-direction: column;
+                padding: 1em 0.5em;
+            }
+            .logo {
+                margin-bottom: 0.5em;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <a href="index.html" class="logo">Car Hub</a> <ul class="navbar-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="shopnow.html">Shop</a></li>
+                <li><a href="service.html">Services</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    <section class="about">
+        <h2>About Us</h2>
+        <p style="font-size:1.3em;color:#222;margin-bottom:2em;">
+            <span style="color:black;font-weight:bold;font-size:1.2em;">Car Hub</span> is more than a dealership—it's a destination for automotive excellence. We curate a collection of the world's most luxurious, innovative, and reliable vehicles, tailored for discerning drivers who demand the best.
+        </p>
+        <div style="display:flex;flex-wrap:wrap;justify-content:center;gap:2em;margin-bottom:2em;">
+            <div style="flex:1 1 250px;min-width:220px;background:#fff3cd;border-radius:10px;padding:1.5em;box-shadow:0 2px 8px rgba(0,0,0,0.07);">
+                <h3 style="color:gold;margin-bottom:0.5em;">Our Vision</h3>
+                <p style="color:#222;">To redefine luxury car ownership in Africa by delivering an unmatched experience, from selection to service.</p>
+            </div>
+            </div>
+            </div>
+            <div style="flex:1 1 250px;min-width:220px;background:#fff3cd;border-radius:10px;padding:1.5em;box-shadow:0 2px 8px rgba(0,0,0,0.07);">
+                <h3 style="color:gold;margin-bottom:0.5em;">Our Values</h3>
+                <ul style="color:#222;padding-left:1em;text-align:left;">
+                  <li>Integrity & Transparency</li>
+                  <li>Customer-Centric Service</li>
+                  <li>Innovation & Excellence</li>
+                  <li>Community Impact</li>
+                </ul>
+            </div>
+        </div>
+        <div style="margin-bottom:2em;">
+            <h3 style="color:gold;margin-bottom:0.5em;">Meet Our Team</h3>
+            <p style="color:#222;">Our passionate team of automotive experts, advisors, and service professionals are dedicated to guiding you through every step—whether you're buying, selling, or maintaining your dream car.</p>
+        </div>
+        <div style="background:#222;border-radius:10px;padding:1.5em;color:fff;box-shadow:0 2px 8px rgba(0,0,0,0.07);">
+            <h3 style="color:gold;margin-bottom:0.5em;">Why Choose Car Hub?</h3>
+            <ul style="padding-left:1em;text-align:left;">
+              <li>Curated selection of premium vehicles</li>
+              <li>Personalized buying experience</li>
+              <li>Transparent pricing & honest advice</li>
+              <li>After-sales support & maintenance</li>
+            </ul>
+        </div>
+    </section>
+     <footer class="site-footer">
+        <div class="footer-content">
+            <div class="footer-copy">2025 Your Car Brand &mdash; All rights reserved</div>
+        </div>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shop Now | </title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="shop.css">
+  <link rel="stylesheet" href="style.css">
+<style>
+    body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #000;
+  color: #fff;
+  margin: 0;
+  padding: 0;
+}
+
+.shop-header {
+  text-align: center;
+  padding: 50px 20px;
+  background: linear-gradient(to bottom, rgba(0,0,0,0.8), rgba(0,0,0,0.9));
+  border-bottom: 2px solid gold;
+}
+
+.shop-header h1 {
+  font-size: 3rem;
+  color: gold;
+  margin-bottom: 10px;
+}
+
+.shop-header p {
+  color: #ccc;
+  font-size: 1.2rem;
+}
+
+.car-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+  padding: 40px;
+}
+
+.car-card {
+  background: #111;
+  border: 1px solid gold;
+  border-radius: 15px;
+  text-align: center;
+  padding: 20px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.car-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 0 20px gold;
+}
+
+.car-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.car-card h3 {
+  color: gold;
+  margin: 15px 0 5px;
+}
+
+.car-card p {
+  color: #ddd;
+  font-size: 1.1rem;
+}
+
+/* Button */
+a{
+  background: gold;
+  color: black;
+  border: none;
+  padding: 10px 25px;
+  border-radius: 25px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: all 0.3s ease;
+  text-decoration: none;
+}
+
+a:hover {
+  background: black;
+  color: gold;
+  border: 1px solid gold;
+  box-shadow: 0 0 10px gold;
+}
+/* Footer */
+.shop-footer {
+  text-align: center;
+  padding: 20px;
+  background: #111;
+  border-top: 2px solid gold;
+  color: #aaa;
+  font-size: 0.9rem;
+}
+</style>
+</head>
+<body>
+
+  <header class="shop-header">
+    <h1>Explore Our Collection</h1>
+    <p>Luxury • Comfort • Performance</p>
+  </header>
+  <nav class="navbar navbar-expand-lg navbar-dark bg-black fixed-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="index.html">LuxRide Autos</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse justify-content-end" id="mainNav">
+        <ul class="navbar-nav">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="shopnow.html">Shop</a></li>
+          <li class="nav-item"><a class="nav-link" href="service.html">Services</a></li>
+          <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+  <section class="car-grid">
+
+    <div class="car-card">
+      <img src="images/car8.jpg" alt="Lexus RX 350">
+      <h3>Lexus RX 350</h3>
+      <p>₦38,400,000</p>
+      <a href="car1.html" class-="view-btn">View Details</a>
+    </div>
+
+    <div class="car-card">
+      <img src="images/mercedes benz gla.jpg" alt="Mercedes Benz GLA">
+      <h3>Mercedes Benz GLA</h3>
+      <p>₦38,500,000</p>
+    <a href="car2.html" class-="view-btn">View Details</a>
+        </div>
+
+    <div class="car-card">
+      <img src="images/car9.jpg" alt="Range Rover Evoque">
+      <h3>Range Rover Evoque</h3>
+      <p>₦154,395,000</p>
+       <a href="car3.html" class-="view-btn">View Details</a>
+    </div>
+
+    <div class="car-card">
+      <img src="images/Tesla model s.jpg" alt="Tesla Model S">
+      <h3>Tesla Model S</h3>
+      <p>₦63,010,000</p>
+      <a href="car4.html" class-="view-btn">View Details</a>
+    </div>
+     <div class="car-card">
+      <img src="images/car7.jpg" alt="BMW X6">
+      <h3>BMW X6</h3>
+      <p>₦750,000,000</p>
+      <a href="car5.html" class-="view-btn">View Details</a>
+    </div>
+      <div class="car-card">
+      <img src="images/car2.jpg" alt="Bentley">
+      <h3>Bentley</h3>
+      <p>₦300,000,000</p>
+      <a href="car6.html" class-="view-btn">View Details</a>
+    </div>
+    </div>
+       <div class="car-card">
+      <img src="images/car3.jpg" alt="Rolls Royce">
+      <h3>Rolls Royce Phantom</h3>
+      <p>₦433,567,900</p>
+      <a href="car7.html" class-="view-btn">View Details</a>
+    </div>
+    </div>
+    <div class="car-card">
+      <img src="images/G90.jpg" alt="Genesis">
+      <h3>Genesis</h3>
+      <p>₦133,411,000</p>
+      <a href="car8.html" class-="view-btn">View Details</a>
+    </div>
+    </div>
+    <div class="car-card">
+      <img src="images/LUXURY 18.webp" alt="Porsche">
+      <h3>Porsche 911 Turbo S</h3>
+      <p>₦228,856,700</p>
+      <a href="car9.html" class-="view-btn">View Details</a>
+    </div>
+    </div>
+   <div class="car-card">
+      <img src="images/LUXURY19.webp " alt="Aston Martin">
+      <h3>Aston Martin DB11</h3>
+      <p>₦400,177,400</p>
+      <a href="car10.html" class-="view-btn">View Details</a>
+    </div>
+    </div>
+    <div class="car-card">
+      <img src="images/LUXURY20.webp" alt="Maserati">
+      <h3>Maserati</h3>
+      <p>₦186,571,700</p>
+      <a href="car11.html" class-="view-btn">View Details</a>
+    </div>
+    </div>
+    <div class="car-card">
+      <img src="images/car30.jpg" alt="Audi">
+      <h3>Audi</h3>
+      <p>57,907,000</p>
+      <a href="car12.html" class-="view-btn">View Details</a>
+    </div>
+    </div>
+    <div class="car-card">
+      <img src="images/ferrari.jpg" alt="Ferrari">
+      <h3>Ferrari</h3>
+      <p>₦148,408,630</p>
+      <a href="car13.html" class-="view-btn">View Details</a>
+    </div>
+    </div>
+    <div class="car-card">
+      <img src="images/m4 widebody.jpg" alt="Mercedes Benz">
+      <h3>Mercedes Benz</h3>
+      <p>₦62,538,000</p>
+      <a href="car4.html" class-="view-btn">View Details</a>
+    </div>
+    </div>
+    <div class="car-card">
+      <img src="images/87.jpg" alt="Tesla">
+      <h3>Tesla</h3>
+      <p>₦301,995,000</p>
+     <a href="car4.html" class-="view-btn">View Details</a>
+    </div>
+    </div>
+    <div class="car-card">
+      <img src="images/00.jpg" alt="Range Rover">
+      <h3>Range Rover</h3>
+      <p>₦227,433,300</p>
+      <a href="car4.html" class-="view-btn">View Details</a>
+    </div>
+    </div>
+    <div class="car-card">
+      <img src="images/098.jpg" alt="Genesis">
+      <h3>Genesis</h3>
+      <p>₦116,862,400</p>
+      <a href="car4.html" class-="view-btn">View Details</a>
+    </div>
+    </div>
+    <div class="car-card">
+      <img src="images/67.jpg" alt="Mercedes-AMG Super SUV">
+      <h3>Mercedes-AMG Super SUV</h3>
+      <p>₦359,000,000</p>
+      <a href="car4.html" class-="view-btn">View Details</a>
+    </div>
+    </div>
+    <div class="car-card">
+      <img src="images/56.jpg" alt="Rolls Royce Phantom">
+      <h3>Rolls Royce Phantom</h3>
+      <p>₦483,000,000</p>
+     <a href="car4.html" class-="view-btn">View Details</a>
+    </div>
+    </div>
+    <div class="car-card">
+      <img src="images/876.jpg" alt="Aston Martin DBX S">
+      <h3>Aston Martin DBX S</h3>
+      <p>₦319,000,000</p>
+      <a href="car4.html" class-="view-btn">View Details</a>
+    </div>
+    </div>
+    <div class="car-card">
+      <img src="images/m03campatation.jpg" alt="BMW i7 xDrive60">
+      <h3>BMW i7 xDrive60</h3>
+      <p>₦186,571,700</p>
+      <a href="car4.html" class-="view-btn">View Details</a>
+    </div>
+    </div>
+    <div class="car-card">
+      <img src="images/mercedes benz.jpg" alt="Mercedes">
+      <h3>Mercedes</h3>
+      <p>₦226,968,270</p>
+      <a href="car4.html" class-="view-btn">View Details</a>
+    </div>
+    </div>
+    <div class="car-card">
+      <img src="images/maybach.jpg" alt="Maybach">
+      <h3>Maybach</h3>
+      <p>₦306,000,000</p>
+      <a href="car4.html" class-="view-btn">View Details</a>
+    </div>
+    </div>
+    <div class="car-card">
+      <img src="images/aston martin.jpg" alt="Aston Martin">
+      <h3>Cadillac Escalade IQL</h3>
+      <p>₦391,680,000</p>
+      <a href="car4.html" class-="view-btn">View Details</a>
+    </div>
+    </div>
+    <div class="car-card">
+      <img src="images/audi.jpg" alt="Audi">
+      <h3>Audi</h3>
+      <p>₦409,475,000</p>
+      <a href="car4.html" class-="view-btn">View Details</a>
+    </div>
+    </div>
+    <div class="car-card">
+      <img src="images/mcLaren.jpg" alt="McLaren">
+      <h3>McLaren</h3>
+      <p>₦759,186,700</p>
+     <a href="car4.html" class-="view-btn">View Details</a>
+    </div>
+    </div>
+    <div class="car-card">
+      <img src="images/porsche.jpg" alt="Porsche">
+      <h3>Porsche</h3>
+      <p>₦650,000,000</p>
+      <a href="car4.html" class-="view-btn">View Details</a>
+    </div>
+    </div>
+    <div class="car-card">
+      <img src="images/lambo.jpg" alt="Lamborghini">
+      <h3>Lamborghini</h3>
+      <p>₦433,576,900</p>
+      <a href="car4.html" class-="view-btn">View Details</a>
+    </div>
+    </div>
+   <div class="car-card">
+      <img src="images/cadillac.jpg" alt="Cadillac">
+      <h3>Cadillac</h3>
+      <p>₦334,932,500</p>
+      <a href="car4.html" class-="view-btn">View Details</a>
+    </div>
+    </div>
+    <div class="car-card">
+      <img src="images/maserati.jpg" alt="Maserati">
+      <h3>Maserati</h3>
+      <p>₦399,118,500</p>
+     <a href="car4.html" class-="view-btn">View Details</a>
+    </div>
+    </div>
+  </section>
+  <footer class="shop-footer">
+    <p>&copy; 2025 Luxe Motors | All Rights Reserved</p>
+  </footer>
+</body>
+</html>

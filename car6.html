@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bentley | LuxRide Autos</title>
+
+  <!-- ✅ Bootstrap CSS (Online) -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- ✅ Bootstrap CSS (Offline) -->
+  <link rel="stylesheet" href="bootstrap-5.3.8-dist/css/bootstrap.min.css">
+
+  <style>
+    body {
+      background-color: #000;
+      color: #fff;
+      font-family: 'Poppins', sans-serif;
+      margin: 0;
+      padding: 0;
+    }
+
+    /* Navbar */
+    .navbar {
+      background-color: #111;
+      border-bottom: 2px solid gold;
+    }
+
+    .navbar-brand {
+      color: gold !important;
+      font-weight: 700;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+    }
+
+    .nav-link {
+      color: #ccc !important;
+      transition: 0.3s ease;
+    }
+
+    .nav-link:hover {
+      color: gold !important;
+    }
+
+    /* Car Section */
+    .car-section {
+      padding: 80px 20px;
+      text-align: center;
+    }
+
+    .car-section h1 {
+      color: gold;
+      font-size: 3rem;
+      font-weight: 700;
+      margin-bottom: 20px;
+      text-transform: uppercase;
+    }
+
+    .car-section p {
+      color: #ccc;
+      max-width: 800px;
+      margin: 0 auto 40px;
+      font-size: 1.1rem;
+    }
+
+    .car-image {
+      width: 100%;
+      max-width: 800px;
+      height: auto;
+      border-radius: 12px;
+      border: 2px solid gold;
+      box-shadow: 0 0 30px rgba(255, 215, 0, 0.1);
+      margin-bottom: 40px;
+    }
+
+    .specs {
+      background-color: #111;
+      border: 1px solid gold;
+      border-radius: 10px;
+      padding: 30px;
+      max-width: 900px;
+      margin: 0 auto 50px;
+      box-shadow: 0 0 20px rgba(255, 215, 0, 0.1);
+    }
+
+    .specs h3 {
+      color: gold;
+      font-weight: 600;
+      margin-bottom: 20px;
+      text-transform: uppercase;
+    }
+
+    .specs ul {
+      list-style: none;
+      padding: 0;
+      text-align: left;
+    }
+
+    .specs li {
+      color: #ddd;
+      font-size: 1rem;
+      margin-bottom: 10px;
+    }
+
+    .btn-lux {
+      background-color: gold;
+      color: #000;
+      font-weight: 600;
+      border: 2px solid gold;
+      padding: 12px 30px;
+      border-radius: 8px;
+      transition: all 0.3s ease;
+      text-transform: uppercase;
+    }
+
+    .btn-lux:hover {
+      background-color: #000;
+      color: gold;
+      border: 2px solid gold;
+    }
+      .btn-outline-primary {
+  color: gold;
+  border: 2px solid gold;
+    background-color: transparent;
+}
+.btn-outline-primary:hover {
+  background-color: gold;
+  color: black;
+    border: 2px solid gold;
+}
+    /* Footer */
+    footer {
+      background-color: #111;
+      color: #999;
+      padding: 20px 0;
+      border-top: 1px solid #222;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ✅ Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">LuxRide Autos</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navmenu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navmenu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+          <li class="nav-item"><a href="shop.html" class="nav-link">Shop</a></li>
+          <li class="nav-item"><a href="about.html" class="nav-link">About</a></li>
+          <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ✅ Car Section -->
+  <section class="car-section">
+    <h1>Bentley</h1>
+    <p>The Bentley stands as the pinnacle of sophistication and craftsmanship. Built for those who desire unmatched comfort and prestige, it combines elegant design, refined performance, and timeless British luxury.</p>
+
+    <img src="images/car2.jpg" alt="Bentley" class="car-image">
+
+    <div class="specs">
+      <h3>Specifications</h3>
+      <ul>
+        <li><strong>Engine:</strong> 6.0L W12 Twin-Turbo</li>
+        <li><strong>Horsepower:</strong> 626 hp</li>
+        <li><strong>Transmission:</strong> 8-Speed Automatic</li>
+        <li><strong>Drivetrain:</strong> All-Wheel Drive</li>
+        <li><strong>Top Speed:</strong> 333 km/h</li>
+        <li><strong>0-100 km/h:</strong> 3.7 seconds</li>
+        <li><strong>Interior:</strong> Handcrafted leather, wood veneer, and gold accents</li>
+        <li><strong>Price:</strong> ₦150,000,000</li>
+      </ul>
+    </div>
+
+    <a href="checkout.html" class="btn btn-lux">Buy Now</a>
+    <a href="shopnow.html" class="btn btn-outline-primary">← Back to Shop</a>
+  </section>
+
+  <!-- ✅ Footer -->
+  <footer>
+    &copy; 2025 LuxRide Autos. All Rights Reserved.
+  </footer>
+
+  <!-- ✅ Bootstrap JS (Online) -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- ✅ Bootstrap JS (Offline) -->
+  <script src="bootstrap-5.3.8-dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

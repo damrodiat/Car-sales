@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Checkout - RoyalDrive</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background-color: #000;
+      color: #fff;
+    }
+
+    .checkout-container {
+      max-width: 600px;
+      margin: 80px auto;
+      background: rgba(20, 20, 20, 0.9);
+      border: 1px solid #bfa34a;
+      border-radius: 15px;
+      padding: 30px;
+      box-shadow: 0 0 20px rgba(191, 163, 74, 0.3);
+    }
+
+    h1 {
+      text-align: center;
+      color: #bfa34a;
+      margin-bottom: 20px;
+    }
+
+    .checkout-container label {
+      display: block;
+      margin-bottom: 5px;
+      color: #bfa34a;
+      font-weight: 500;
+    }
+
+    .checkout-container input,
+    .checkout-container select,
+    .checkout-container textarea {
+      width: 100%;
+      padding: 10px;
+      margin-bottom: 15px;
+      background: #111;
+      border: 1px solid #bfa34a;
+      color: #fff;
+      border-radius: 8px;
+      outline: none;
+      font-size: 15px;
+      transition: border 0.3s;
+    }
+
+    .checkout-container input:focus,
+    .checkout-container select:focus,
+    .checkout-container textarea:focus {
+      border-color: gold;
+      box-shadow: 0 0 5px gold;
+    }
+
+    .checkout-container button {
+      width: 100%;
+      background: #bfa34a;
+      color: #000;
+      padding: 12px;
+      border: none;
+      border-radius: 8px;
+      font-size: 16px;
+      font-weight: bold;
+      cursor: pointer;
+      transition: all 0.3s ease;
+    }
+
+    .checkout-container button:hover {
+      background: #000;
+      color: #bfa34a;
+      border: 1px solid #bfa34a;
+      box-shadow: 0 0 10px gold;
+    }
+
+    .back-link {
+      display: block;
+      text-align: center;
+      margin-top: 20px;
+      color: #bfa34a;
+      text-decoration: none;
+      transition: color 0.3s;
+    }
+
+    .back-link:hover {
+      color: gold;
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="checkout-container">
+    <h1>Checkout</h1>
+
+    <form action="#" method="post">
+      <label for="name">Full Name</label>
+      <input type="text" id="name" name="name" placeholder="Enter your full name" required>
+
+      <label for="email">Email Address</label>
+      <input type="email" id="email" name="email" placeholder="Enter your email" required>
+
+      <label for="phone">Phone Number</label>
+      <input type="tel" id="phone" name="phone" placeholder="+234..." required>
+
+      <label for="car">Car Model</label>
+      <select id="car" name="car">
+        <option value="lamborghini">Lexus RX 350</option>
+        <option value="rolls-royce">Rolls-Royce Phantom</option>
+        <option value="mercedes">Mercedes G-Wagon</option>
+        <option value="tesla">Tesla Model X</option>
+        <option>Range Rover Evoque</option>
+      </select>
+
+      <label for="address">Delivery Address</label>
+      <textarea id="address" name="address" rows="3" placeholder="Enter your delivery address"></textarea>
+
+      <button type="submit">Place Order</button>
+    </form>
+
+    <a href="shopnow.html" class="back-link">← Back to Shop</a>
+  </div>
+  <footer class="site-footer">
+        <div class="footer-content">
+            <div class="footer-copy">2025 Your Car Brand &mdash; All rights reserved</div>
+        </div>
+    </footer>
+</body>
+</html>

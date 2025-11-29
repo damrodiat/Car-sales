@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | LuxRide Autos</title>
+
+  <!-- ✅ Bootstrap CSS (Online) -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- ✅ Bootstrap CSS (Offline) -->
+  <link rel="stylesheet" href="bootstrap-5.3.8-dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="style.css">
+
+  <style>
+    body {
+      background-color: #000;
+      color: #fff;
+      font-family: 'Poppins', sans-serif;
+      margin: 0;
+      padding: 0;
+    }
+
+    /* Navbar */
+    .navbar {
+      background-color: #111;
+      border-bottom: 2px solid gold;
+    }
+
+    .navbar-brand {
+      color: gold !important;
+      font-weight: 700;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+    }
+
+    .nav-link {
+      color: #ccc !important;
+      transition: 0.3s ease;
+    }
+
+    .nav-link:hover {
+      color: gold !important;
+    }
+
+    /* Page Header */
+    .contact-header {
+      text-align: center;
+      padding: 80px 20px 40px;
+    }
+
+    .contact-header h1 {
+      color: gold;
+      font-weight: 700;
+      font-size: 3rem;
+      text-transform: uppercase;
+    }
+
+    .contact-header p {
+      color: #ccc;
+      font-size: 1.1rem;
+      margin-top: 10px;
+    }
+
+    /* Contact Form */
+    .contact-section {
+      max-width: 800px;
+      margin: 0 auto 80px;
+      background-color: #111;
+      border: 1px solid gold;
+      border-radius: 12px;
+      box-shadow: 0 0 25px rgba(255, 215, 0, 0.1);
+      padding: 40px;
+    }
+
+    .form-label {
+      color: gold;
+      font-weight: 500;
+    }
+
+    .form-control {
+      background-color: #000;
+      border: 1px solid #444;
+      color: #fff;
+      border-radius: 8px;
+      padding: 10px 15px;
+      transition: border 0.3s ease;
+    }
+
+    .form-control:focus {
+      border-color: gold;
+      box-shadow: none;
+    }
+
+    .btn-lux {
+      background-color: gold;
+      color: #000;
+      font-weight: 600;
+      border: 2px solid gold;
+      padding: 10px 25px;
+      border-radius: 8px;
+      transition: all 0.3s ease;
+      text-transform: uppercase;
+    }
+
+    .btn-lux:hover {
+      background-color: #000;
+      color: gold;
+      border: 2px solid gold;
+    }
+
+    /* Info Section */
+    .contact-info {
+      text-align: center;
+      margin-top: 50px;
+    }
+
+    .contact-info h5 {
+      color: gold;
+      font-weight: 600;
+      margin-bottom: 10px;
+    }
+
+    .contact-info p {
+      color: #ccc;
+      font-size: 15px;
+    }
+
+    /* Footer */
+    footer {
+      background-color: #111;
+      color: #999;
+      text-align: center;
+      padding: 20px 0;
+      border-top: 1px solid #222;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- ✅ Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">LuxRide Autos</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navmenu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navmenu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+          <li class="nav-item"><a href="shop.html" class="nav-link">Shop</a></li>
+          <li class="nav-item"><a href="about.html" class="nav-link">About</a></li>
+          <li class="nav-item"><a href="contact.html" class="nav-link active" style="color: gold !important;">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ✅ Contact Header -->
+  <div class="contact-header">
+    <h1>Contact Us</h1>
+    <p>We’d love to hear from you — send us a message or visit our showroom today.</p>
+  </div>
+
+  <!-- ✅ Contact Form -->
+  <div class="contact-section">
+    <form>
+      <div class="mb-3">
+        <label for="name" class="form-label">Full Name</label>
+        <input type="text" class="form-control" id="name" placeholder="Enter your full name" required>
+      </div>
+
+      <div class="mb-3">
+        <label for="email" class="form-label">Email Address</label>
+        <input type="email" class="form-control" id="email" placeholder="Enter your email" required>
+      </div>
+
+      <div class="mb-3">
+        <label for="phone" class="form-label">Phone Number</label>
+        <input type="tel" class="form-control" id="phone" placeholder="Enter your phone number">
+      </div>
+
+      <div class="mb-3">
+        <label for="message" class="form-label">Your Message</label>
+        <textarea class="form-control" id="message" rows="5" placeholder="Write your message here..." required></textarea>
+      </div>
+
+      <div class="text-center">
+        <button type="submit" class="btn btn-lux">Send Message</button>
+      </div>
+    </form>
+
+    <div class="contact-info mt-5">
+      <h5>📍 Address</h5>
+      <p>25 Iyalaje Street, Badagry, Lagos, Nigeria</p>
+
+      <h5>📞 Call Us</h5>
+      <p>+234 907 721 8081</p>
+
+      <h5>✉ Email</h5>
+      <p>info@luxrideautos.com</p>
+    </div>
+  </div>
+
+  <!-- ✅ Footer -->
+  <footer>
+    &copy; 2025 LuxRide Autos. All Rights Reserved.
+  </footer>
+
+  <!-- ✅ Bootstrap JS (Online) -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- ✅ Bootstrap JS (Offline) -->
+  <script src="bootstrap-5.3.8-dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
