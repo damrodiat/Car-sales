@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mercedes-AMG Super SUV | LuxRide Autos</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="bootstrap-5.3.8-dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      background-color: #000;
+      color: #fff;
+      font-family: "Poppins", sans-serif;
+    }
+    .navbar {
+      background: rgba(0, 0, 0, 0.8);
+      border-bottom: 2px solid gold;
+      z-index: 10;
+    }
+    .navbar-brand {
+      color: gold !important;
+      font-weight: 700;
+      letter-spacing: 1px;
+    }
+    .nav-link {
+      color: #ddd !important;
+      transition: 0.3s ease;
+    }
+    .nav-link:hover {
+      color: gold !important;
+    }
+    header {
+      text-align: center;
+      padding: 40px 20px 10px;
+    }
+    header h1 {
+      color: gold;
+      font-size: 32px;
+      letter-spacing: 1px;
+      margin-bottom: 10px;
+    }
+    header p {
+      color: #ccc;
+      font-size: 14px;
+      max-width: 600px;
+      margin: auto;
+    }
+    .car-showcase {
+      width: 85%;
+      margin: 50px auto;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 25px;
+    }
+    .car-showcase img {
+      width: 100%;
+      max-width: 700px;
+      border-radius: 12px;
+      border: 2px solid gold;
+      box-shadow: 0 0 20px rgba(255, 215, 0, 0.3);
+    }
+    .car-details {
+      background-color: #0a0a0a;
+      border: 1px solid gold;
+      border-radius: 12px;
+      padding: 30px;
+      width: 80%;
+      line-height: 1.7;
+    }
+    .car-details h2 {
+      color: gold;
+      font-size: 24px;
+      margin-bottom: 10px;
+      border-bottom: 1px solid gold;
+      padding-bottom: 8px;
+      display: inline-block;
+    }
+    .car-details ul {
+      list-style: none;
+      padding: 0;
+      margin-top: 15px;
+    }
+    .car-details li {
+      margin-bottom: 10px;
+      color: #ddd;
+    }
+    .buy-btn {
+      display: inline-block;
+      background: gold;
+      color: black;
+      font-weight: 600;
+      padding: 10px 20px;
+      border-radius: 8px;
+      text-decoration: none;
+      margin-top: 25px;
+      transition: 0.3s ease;
+    }
+    .buy-btn:hover {
+      background: black;
+      color: gold;
+      border: 1px solid gold;
+    }
+    .back-link {
+      display: block;
+      text-align: center;
+      margin: 40px 0 20px;
+    }
+    .back-link a {
+      color: gold;
+      text-decoration: none;
+      font-size: 14px;
+      transition: 0.3s;
+    }
+    .back-link a:hover {
+      text-decoration: underline;
+    }
+    footer {
+      background-color: #111;
+      color: #aaa;
+      text-align: center;
+      padding: 15px 0;
+      border-top: 1px solid #222;
+      margin-top: 50px;
+    }
+  </style>
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">LuxRide Autos</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navmenu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navmenu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+          <li class="nav-item"><a href="shopnow.html" class="nav-link">Shop</a></li>
+          <li class="nav-item"><a href="service.html" class="nav-link">Services</a></li>
+          <li class="nav-item"><a href="about.html" class="nav-link">About</a></li>
+          <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+  <header>
+    <h1>Mercedes-AMG Super SUV</h1>
+    <p>Experience ultimate luxury and power with the Mercedes-AMG Super SUV. The pinnacle of performance, elegance, and advanced technology.</p>
+  </header>
+  <div class="car-showcase">
+    <img src="images/67.jpg" alt="Mercedes-AMG Super SUV">
+    <div class="car-details">
+      <h2>Specifications</h2>
+      <ul>
+        <li><strong>Engine:</strong> 4.0L Twin-Turbo V8</li>
+        <li><strong>Horsepower:</strong> 625 hp</li>
+        <li><strong>0-60 mph:</strong> 3.8 seconds</li>
+        <li><strong>Top Speed:</strong> 174 mph</li>
+        <li><strong>Transmission:</strong> 9-speed automatic</li>
+        <li><strong>Drive Type:</strong> All-Wheel Drive (AWD)</li>
+        <li><strong>Interior:</strong> Premium leather, AMG performance seats, panoramic roof</li>
+        <li><strong>Technology:</strong> 12.3" digital cockpit, COMAND online, advanced driver assist</li>
+        <li><strong>Seating:</strong> 5-seater luxury SUV</li>
+        <li><strong>Off-road:</strong> Adaptive air suspension, terrain modes</li>
+      </ul>
+      <a href="checkout.html" class="buy-btn">Buy Now</a>
+    </div>
+  </div>
+  <div class="back-link">
+    <a href="shopnow.html">← Back to Shop</a>
+  </div>
+  <footer>
+    &copy; 2025 LuxRide Autos. All Rights Reserved.
+  </footer>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="bootstrap-5.3.8-dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
